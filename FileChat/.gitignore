@@ -1,0 +1,32 @@
+# Environment variables
+.env
+
+
+# Vector store
+vector_store/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+
+# OS
+.DS_Store
+Thumbs.db
